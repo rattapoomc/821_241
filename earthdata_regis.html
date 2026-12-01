@@ -1,0 +1,259 @@
+<html lang="en">
+
+<head>
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Document Title </title>
+    <style>
+        body {
+            font-family: 'Kanit', sans-serif;
+            font-weight: 400;
+            font-size: 16px;
+            color: #2c3e50;
+            background-color: #fff;
+            margin: 0;
+            padding: 0 0 60px 0;
+            line-height: 1.5;
+        }
+
+        body>div:first-child {
+            padding: 20px 24px !important;
+            gap: 16px !important;
+        }
+
+        body>div:first-child img {
+            height: 48px !important;
+        }
+
+        body>div:first-child p {
+            font-size: 28px;
+            font-weight: 300;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+        }
+
+        h1[style] {
+            font-size: 34px;
+            font-weight: 400;
+            margin: 40px auto 0 auto;
+            padding: 28px 44px;
+            max-width: 1000px;
+            box-sizing: border-box;
+        }
+
+        h1:not([style]) {
+            font-size: 24px;
+            font-weight: 300;
+            color: #3b4a5a;
+            max-width: 1000px;
+            margin: 40px auto 24px auto;
+            padding: 0 44px;
+            box-sizing: border-box;
+        }
+
+        p,
+        hr {
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+            box-sizing: border-box;
+        }
+
+        p {
+            padding: 0 44px;
+            margin-top: 0;
+            margin-bottom: 24px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #e3e6ea;
+            margin-top: 40px;
+            margin-bottom: 0;
+        }
+
+        label {
+            font-weight: 700;
+            font-size: 18px;
+            color: #2c3e50;
+            display: inline-block;
+            margin-bottom: 8px;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"],
+        select {
+            width: 100%;
+            max-width: 600px;
+            padding: 14px 12px;
+            font-size: 16px;
+            font-family: inherit;
+            color: #2c3e50;
+            background-color: #fff;
+            border: 1px solid #d0d5db;
+            border-radius: 3px;
+            box-sizing: border-box;
+        }
+
+        input[type="text"]:focus,
+        input[type="password"]:focus,
+        input[type="email"]:focus,
+        select:focus {
+            outline: none;
+            border-color: #1a73c8;
+            box-shadow: 0 0 0 2px rgba(26, 115, 200, 0.2);
+        }
+
+        input[type="checkbox"] {
+            width: 20px;
+            height: 20px;
+            cursor: pointer;
+        }
+
+        input[type="submit"] {
+            display: block;
+            max-width: 1000px;
+            margin: 32px auto 0 44px;
+            font-family: inherit;
+        }
+
+        @media (min-width: 1088px) {
+            input[type="submit"] {
+                margin-left: calc((100% - 1000px) / 2 + 44px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div style="background-color: black; color: white; padding: 10px; display: flex; align-items: center; gap: 12px;">
+        <img src="https://gpm.nasa.gov/sites/default/files/document_files/NASA-Logo-Large.png" alt="NASA logo"
+            style="height: 40px; width: auto;">
+        <p style="margin: 0;">EarthData Login</p>
+    </div>
+    <h1 style="background-color: black; color: white;">Register for an Earthdata Login Profile</h1>
+    <h1>Profile Information</h1>
+
+    <p>
+        <label for="username">Username: * </label><br>
+        <input type="text" id="username" name="username" required minlength="4" maxlength="30" pattern="[a-zA-Z0-9_]+"
+            title="Username must Be a Minimum of 4 characters and Be a Maximum of 30 characters.">
+    </p>
+
+    <p>
+        <label for="password">Password: * </label><br>
+        <input type="password" id="password" name="password" required minlength="12"
+            title="Password must Be a Minimum of 12 characters with One Number and One Special Character.">
+    </p>
+
+    <p>
+        <label for="confirm_password">Password Confirmation: * </label><br>
+        <input type="password" id="confirm_password" name="confirm_password" required minlength="12"
+            title="Password must Be a Minimum of 12 characters with One Number and One Special Character.">
+    </p>
+
+    <hr>
+    <h1>User Information</h1>
+
+    <p>
+        <label for="first_name">First Name: * </label><br>
+        <input type="text" id="first_name" name="first_name" required>
+    </p>
+
+    <p>
+        <label for="last_name">Last Name: * </label><br>
+        <input type="text" id="last_name" name="last_name" required>
+    </p>
+
+    <p>
+        <label for="middle_initial">Middle Initial: </label><br>
+        <input type="text" id="middle_initial" name="middle_initial" maxlength="1">
+    </p>
+
+    <p>
+        <label for="email">Email: * </label><br>
+        <input type="email" id="email" name="email" required>
+    </p>
+
+    <hr>
+
+    <h1>Country Information</h1>
+
+    <p>
+        <label for="country">Country: * </label><br>
+        <select id="country" name="country" required>
+            <option value="">Select a Country</option>
+            <option value="United States">United States</option>
+            <option value="United Kingdom">United Kingdom</option>
+            <option value="Thailand">Thailand</option>
+        </select>
+    </p>
+
+    <hr>
+
+    <h1>Affiliations</h1>
+
+
+    <p>
+        <label for="afflication">Affiliation: * </label><br>
+        <select id="affiliation" name="affiliation" required>
+            <option value="">Select an Affiliation</option>
+            <option value="Government">Government</option>
+            <option value="Commercial">Commercial</option>
+            <option value="Education">Education</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="study_area">Study Area: </label><br>
+        <select id="study_area" name="study_area">
+            <option value="">Select a Study Area</option>
+            <option value="Earth Science">Earth Science</option>
+            <option value="Atmospheric Science">Atmospheric Science</option>
+            <option value="Oceanography">Oceanography</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="user_type">User Type: </label><br>
+        <select id="user_type" name="user_type">
+            <option value="">Select a User Type</option>
+            <option value="Researcher">Researcher</option>
+            <option value="Student">Student</option>
+            <option value="Educator">Educator</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="organization">Organization: </label><br>
+        <input type="text" id="organization" name="organization">
+    </p>
+
+    <hr>
+
+    <h1>Agreements</h1>
+    
+    <p style="background-color: #eaf3fb; padding: 16px 20px; border-radius: 4px;">
+        <input type="checkbox" id="notify" name="notify">
+        <label for="notify" style="font-weight: 400; font-size: 16px;">Please notify me via email with important information
+            about EOSDIS science data products (e.g. updates, new data releases, quality issues), EOSDIS applications/tools
+            (e.g. updates, service outages), and other relevant information for users.</label>
+    </p>
+
+    <hr>
+
+    <input type="submit" value="Continue" style="
+      background-color: #32CD32;
+      color: white;
+      padding: 12px 24px;
+      font-size: 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    ">
+
+
+</body>
+
+</html>

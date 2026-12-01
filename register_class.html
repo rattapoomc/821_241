@@ -1,0 +1,116 @@
+<html lang="th">
+<head>
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Member Registration </title>
+</head>
+<body>
+
+    <h1>สมัครสมาชิก</h1>
+    <p>กรุณากรอกข้อมูลของท่านให้ครบถ้วน ช่องที่มี * หมายถึงจำเป็นต้องกรอก </p>
+
+    <form>
+        <fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <p>
+            <label for="name">ชื่อผู้ใช้ * </label><br>
+            <input type="text" id="username" name="username"
+                placeholder="เช่น abc_ku" 
+                required minlength="4" maxlength="20"
+                pattern="[a-zA-Z0-9_]+"
+                title="ชื่อผู้ใช้ต้องมีความยาว 4-20 ตัวอักษร และสามารถประกอบด้วยตัวอักษรภาษาอังกฤษ ตัวเลข และเครื่องหมาย _ เท่านั้น"><
+            </p>
+
+            <p>
+            <label for="email">อีเมล * </label><br>
+            <input type="email" id="email" name="email"  required><br>
+            </p>
+
+            <p>
+            <label for="password">รหัสผ่าน * </label><br>
+            <input type="password" id="password" name="password"
+                required minlength="6" maxlength="100"
+                title="รหัสผ่านต้องมีความยาว 6-100 ตัวอักษร"><br><br>
+            </p>
+            
+        </fieldset>
+            <legend>ข้อมูลส่วนตัว</legend>
+            <p>
+                <label for="fullname">ชื่อ-นามสกุล * </label><br>
+                <input type="text" id="fullname" name="fullname" required>
+            </p>
+
+            <p>
+                <label for="gender">เพศ * </label><br>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">ชาย</label><br>
+                <input type="radio" id="female" name="gender" value="female">
+                <label for="female">หญิง</label>
+            </p>
+
+            <p>
+                <label for="dob">วันเกิด * </label><br>
+                <input type="date" id="dob" name="dob" required>
+            </p>
+
+            <p>
+                <label for="เบอร์โทรศัพท์">เบอร์โทรศัพท์ * </label><br>
+                <input type="tel" id="phone" name="phone" required>
+            </p>
+
+            <p> 
+                <label for="ชั้นปีการศึกษา">ชั้นปีการศึกษา * </label><br>
+                <select id="year" name="year" required>
+                    <option value="">-- กรุณาเลือก --</option>
+                    <option value="1">ปี 1</option>
+                    <option value="2">ปี 2</option>
+                    <option value="3">ปี 3</option>
+                    <option value="4">ปี 4</option>
+                </select>
+            </p>
+
+            <p>
+                <label for="major">สาขาวิชา * </label><br>
+                <select id="major" name="major" required>
+                    <option value="">-- กรุณาเลือก --</option>
+                    <option value="cs">วิทยาการคอมพิวเตอร์</option>
+                    <option value="it">เทคโนโลยีสารสนเทศ</option>
+                    <option value="se">วิศวกรรมซอฟต์แวร์</option>
+                </select>
+            </p>
+
+            <p> 
+                <label for="จังหวัด">จังหวัด * </label><br>
+                <select id="province" name="province" required>
+                    <option value="">-- กรุณาเลือก --</option>
+                    <option value="bangkok">กรุงเทพมหานคร</option>
+                    <option value="chiangmai">นครปฐม</option>
+                </select>
+            </p>
+        </fieldset>
+
+        <fieldset>  
+            <p>ความสนใจ</p>
+            <input type="checkbox" id="interest1" name="interest" value="sports">
+            <label for="interest1">Web Development</label><br>
+            <input type="checkbox" id="interest2" name="interest" value="music">
+            <label for="interest2">Software Engineering</label><br>
+            <input type="checkbox" id="interest3" name="interest" value="travel">
+            <label for="interest3">Network Administration</label><br>
+
+            <p>ระดับทักษะด้าน IT ลากเลือก1-10</p>
+            <input type="range" id="skill" name="skill" min="1" max="10">
+
+            <p>เลือกสีธีมที่ชอบ</p>
+            <input type="color" id="theme" name="theme" value="#ff0000">
+
+            <p>อัปโหลดรูปโปรไฟล์</p>
+            <input type="file" id="profile" name="profile" accept="image/*">
+
+            <p>เขียนข้อความแนะนำตัวเอง</p>
+            <textarea id="bio" name="bio" rows="4" cols="50"></textarea>
+
+        </fieldset>
+    </form>
+</body>
+</html>
